@@ -252,7 +252,7 @@
             ".validate": "newData.isString() && newData.val().length >= 3 && newData.val().length <= 80"
           },
           "mensaje": {
-            ".validate": "newData.isString() && newData.val().length >= 3 && newData.val().length <= 800"
+            ".validate": "newData.isString() && newData.val().length >= 3 && newData.val().length <= 600"
           },
           "firma": {
             ".validate": "newData.isString() && newData.val().length <= 80"
